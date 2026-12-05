@@ -66,6 +66,7 @@ set(MODS
         World
         FreelancerSeeder
         QuickSave
+        ModMenu
 )
 
 foreach (MOD IN LISTS MODS)
