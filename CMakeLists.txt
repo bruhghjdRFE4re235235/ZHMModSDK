@@ -44,6 +44,7 @@ add_subdirectory(DirectInputProxy)
 
 # Mods.
 set(MODS
+        ModMenu
         WakingUpNpcs
         NoPause
         SkipIntro
@@ -66,7 +67,6 @@ set(MODS
         World
         FreelancerSeeder
         QuickSave
-        ModMenu
 )
 
 foreach (MOD IN LISTS MODS)
